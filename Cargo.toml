@@ -2,6 +2,7 @@
 name = "promogram"
 version = "0.1.0"
 edition = "2024"
+rust-version = "1.100"
 description = "Lightweight GPUI desktop client unifying public Telegram promotion groups with referral-stripped deduplication, favorites, and keyword alerts."
 license = "MIT"
 

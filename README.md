@@ -24,6 +24,8 @@
 
 ## Build Prerequisites
 
+Requires **Rust 1.100+** (`rustup update stable`), as `gpui-pre` uses `std::mem::DropGuard` (stabilized in Rust 1.100.0).
+
 ### Linux (Ubuntu / Debian)
 ```bash
 sudo apt-get update && sudo apt-get install -y \
@@ -34,7 +36,7 @@ sudo apt-get update && sudo apt-get install -y \
 ```
 
 ### macOS / Windows
-Install a current Rust toolchain (`rustup`). GPUI uses Metal on macOS and DirectX/Vulkan on Windows.
+Install or update to **Rust 1.100+** (`rustup update stable`). GPUI uses Metal on macOS and DirectX/Vulkan on Windows.
 
 ## Running & Testing
 
